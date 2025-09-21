@@ -1,0 +1,12 @@
+### Add New Pet
+POST http://localhost:3001/api/v1/pets
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNjg3NTAyZjIyMDMwODk5NzczYTZlMjE3IiwiZW1haWwiOiJhZG1pbkBleGFtcGxlLmNvbSIsImlhdCI6MTc1MjQ5ODk2OSwiZXhwIjoxNzUyNTEzMzY5fQ.CYl3JgByCpJuBa5NoZo5Abnf42Xtob0daYLF-p4TB2Q
+Content-Type: application/json
+
+{
+  "name": "Luna",
+  "description": "Cute playful puppy",
+  "breed": "Labrador",
+  "age": "4 months",
+  "location": "Mumbai"
+}
